@@ -1,47 +1,43 @@
 # Computational Workflow for Ligand–Protein Interaction Studies
 
-This repository demonstrates a reproducible computational workflow
-for studying small-molecule interactions with serum proteins.
+This repository documents my **individual computational workflow**
+developed during **collaborative research projects** in computational chemistry.
 
 -----------------
+
 ⚠️ **Note**  
 
-This repository is intended for **methodological demonstration only**.
-All structures, figures, and data provided here are placeholders or
-representative examples. No original experimental or unpublished
-group data are shared.
+This repository does NOT contain raw research data or manuscript results.
+- All examples are **dummy, illustrative, or workflow demonstrations**.
+- The purpose is to showcase **DFT, docking, and Multiwfn exposure**.
 
 ----------------------
-## Workflow Overview
-The workflow includes:
-- Ligand preparation
-- Protein preparation
-- Molecular docking
-- Interaction analysis
-- Visualization and reporting
 
-The pipeline reflects best practices commonly used in
-computational chemistry and molecular modeling studies.
+## Skills Demonstrated
+- Density Functional Theory (DFT)
+- Gaussian software
+- Multiwfn analysis (NBO, AIM)
+- Molecular Docking (AutoDock Vina)
+- Protein–ligand interaction analysis
+- Linux (Ubuntu/WSL) workflow
+
 --------------------------
-## Tools Used
-- AutoDock Tools
-- PyMOL
-- Chimera
-- Python (for analysis)
-- Bash scripting
------------------
+
 ## Repository Purpose
 - Showcase computational chemistry workflow design
 - Demonstrate reproducibility practices
 - Serve as a learning and reference resource
+
 ------------------
+
 ## Disclaimer
 This repository does not reproduce or distribute figures,
 coordinates, or quantitative results from any published or
 collaborative research project.
 
 ------------------------------------
-
+## Project Status
+Repository is **under active development** for PhD applications.
 ## Authorship and Attribution
 
 The original scientific study related to this workflow
