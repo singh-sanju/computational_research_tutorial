@@ -37,15 +37,16 @@ collaborative research project.
 
 ------------------------------------
 ## Project Status
-Repository is **under active development** for PhD applications.
+Repository is **under development** for learning purpose.
 ## Authorship and Attribution
 
 The original scientific study related to this workflow
 was conducted as a **collaborative group project**.
-This repository does not claim ownership of experimental
+This repository does not claim ownership of any
 data or published figures.
 
 The present repository is maintained solely to demonstrate
 the computational workflow and technical implementation.
+
 
 
